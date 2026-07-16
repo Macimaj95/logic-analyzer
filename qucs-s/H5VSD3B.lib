@@ -1,0 +1,17 @@
+*------------------------------------------------------------
+* H5VSD3B simplified bidirectional TVS ESD diode model
+* Hongjiacheng
+*
+* VRWM : 5V
+* VBR  : ~6.2-9V
+* CJ   : 1.5pF max
+*------------------------------------------------------------
+
+.SUBCKT H5VSD3B A K
+
+D1 A K H5VSD3B_D
+D2 K A H5VSD3B_D
+
+.MODEL H5VSD3B_D D( IS=1e-12 N=1.05 RS=0.8 BV=7.5 IBV=1m CJO=1.5p M=0.35 VJ=0.7 TT=1n )
+
+.ENDS H5VSD3B

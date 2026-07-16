@@ -1,0 +1,22 @@
+*------------------------------------------------------------
+* Bidirectional TVS approximation
+*------------------------------------------------------------
+
+.SUBCKT SRV05_BI A K
+
+D1 A K SRV05_D
+D2 K A SRV05_D
+
+.MODEL SRV05_D D(
++ IS=1e-12
++ N=1.05
++ RS=0.5
++ BV=6.8
++ IBV=1m
++ CJO=3p
++ M=0.35
++ VJ=0.7
++ TT=1n
+)
+
+.ENDS SRV05_BI
